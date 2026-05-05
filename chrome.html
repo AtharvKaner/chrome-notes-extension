@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome Extension</title>
+    <link rel="stylesheet" href="chrome.css" >
+</head>
+<body>
+    <div class="input-container">
+        <input type="text" id="input-el" placeholder="Enter note/url...">
+        <div class="search-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search-el" placeholder="Search...">
+        </div>
+    </div>
+    <div class="button-container">
+        <button id="tab-btn">Save Tab</button>
+        <button id="save-btn" >Save</button>
+        <button id="delete-btn">Delete All</button>
+    </div>
+    <ul id="ul-el"></ul>
+    <script src="chrome.js"></script>
+</body>
+</html>
